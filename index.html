@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Mallepalli Bharathi — Software Engineer, Python Developer, ServiceNow Certified. Portfolio showcasing projects, skills, and experience." />
+<title>Mallepalli Bharathi — Software Engineer & ServiceNow Developer</title>
+
+<!-- Fonts: distinctive display + clean body -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,800&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Custom cursor (desktop only, disabled on touch via JS) -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Background grain + gradient orbs -->
+<div class="bg-decor" aria-hidden="true">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="grain"></div>
+</div>
+
+<!-- Navigation -->
+<header class="nav">
+  <a href="#top" class="nav-logo" data-cursor="hover">
+    <span class="logo-mark">MB</span>
+    <span class="logo-dot"></span>
+  </a>
+  <nav class="nav-links">
+    <a href="#about" data-cursor="hover">About</a>
+    <a href="#skills" data-cursor="hover">Skills</a>
+    <a href="#projects" data-cursor="hover">Projects</a>
+    <a href="#experience" data-cursor="hover">Experience</a>
+    <a href="#contact" data-cursor="hover" class="nav-cta">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-grid">
+    <div class="hero-left reveal">
+      <p class="eyebrow"><span class="dot-pulse"></span> Available for opportunities</p>
+      <h1 class="hero-title">
+        Building <em>thoughtful</em><br>
+        software,<br>
+        <span class="gradient-text">one line at a time.</span>
+      </h1>
+      <p class="hero-sub">
+        I'm <strong>Mallepalli Bharathi</strong> — a Computer Science graduate (CGPA 9.4) passionate about Python, cloud computing, and the ServiceNow platform. I turn ideas into clean, working code.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" data-cursor="hover">
+          <span>See my work</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button type="button" class="btn btn-ghost" data-cursor="hover" id="openResume">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 2v6h6M9 13h6M9 17h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Click here to view resume</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-right reveal">
+      <div class="profile-card" data-cursor="hover">
+        <div class="card-glow" aria-hidden="true"></div>
+        <div class="card-header">
+          <div class="avatar-circle">
+            <span>MB</span>
+            <span class="avatar-status" aria-label="Available"></span>
+          </div>
+          <div class="card-identity">
+            <h3 class="card-name">Mallepalli Bharathi</h3>
+            <p class="card-role">Software Engineer<span class="role-sep">·</span>ServiceNow Developer</p>
+            <p class="card-location">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s7-7.58 7-13a7 7 0 1 0-14 0c0 5.42 7 13 7 13Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+              Pulivendula, Andhra Pradesh
+            </p>
+          </div>
+        </div>
+
+        <ul class="card-stats">
+          <li><strong>9.4</strong><span>CGPA</span></li>
+          <li><strong>2×</strong><span>Certs</span></li>
+          <li><strong>AWS</strong><span>Intern</span></li>
+        </ul>
+
+        <div class="card-tags">
+          <span>Python</span><span>SQL</span><span>AWS</span><span>ServiceNow</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Python</span><span>·</span>
+      <span>ServiceNow</span><span>·</span>
+      <span>AWS Cloud</span><span>·</span>
+      <span>SQL</span><span>·</span>
+      <span>Machine Learning</span><span>·</span>
+      <span>Streamlit</span><span>·</span>
+      <span>Problem Solving</span><span>·</span>
+      <span>Python</span><span>·</span>
+      <span>ServiceNow</span><span>·</span>
+      <span>AWS Cloud</span><span>·</span>
+      <span>SQL</span><span>·</span>
+      <span>Machine Learning</span><span>·</span>
+      <span>Streamlit</span><span>·</span>
+      <span>Problem Solving</span><span>·</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="section-header reveal">
+    <span class="section-num">01</span>
+    <h2 class="section-title">About<em>.</em></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p class="lead">
+        I'm a recent <strong>Computer Science Engineering</strong> graduate from K.S.R.M. College of Engineering with a strong academic record and genuine excitement for building software that solves real problems.
+      </p>
+      <p>
+        My journey blends <strong>Python development</strong>, <strong>cloud computing on AWS</strong>, and the <strong>ServiceNow platform</strong> — where I hold two professional certifications. I enjoy the moment when scattered ideas finally click into clean, working code.
+      </p>
+      <p>
+        Outside of coursework, I've trained deep learning models, deployed cloud-native applications, and explored how technology can simplify everyday challenges. I'm currently looking for my first full-time role where I can learn fast and contribute meaningfully.
+      </p>
+    </div>
+    <div class="about-facts reveal">
+      <div class="fact"><span class="fact-label">Based in</span><span class="fact-value">Pulivendula, AP</span></div>
+      <div class="fact"><span class="fact-label">Education</span><span class="fact-value">B.Tech CSE, 9.4 CGPA</span></div>
+      <div class="fact"><span class="fact-label">Focus</span><span class="fact-value">SWE · ServiceNow</span></div>
+      <div class="fact"><span class="fact-label">Languages</span><span class="fact-value">EN · Telugu · Hindi</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section skills" id="skills">
+  <div class="section-header reveal">
+    <span class="section-num">02</span>
+    <h2 class="section-title">Skills<em>.</em></h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal" data-cursor="hover">
+      <div class="skill-icon">{ }</div>
+      <h3>Programming</h3>
+      <ul><li>Python</li><li>C</li><li>SQL</li></ul>
+    </div>
+    <div class="skill-card reveal" data-cursor="hover">
+      <div class="skill-icon">&lt;/&gt;</div>
+      <h3>Web</h3>
+      <ul><li>HTML5 & CSS3</li><li>Streamlit</li><li>JavaScript (basics)</li></ul>
+    </div>
+    <div class="skill-card reveal" data-cursor="hover">
+      <div class="skill-icon">☁</div>
+      <h3>Cloud & DevOps</h3>
+      <ul><li>AWS EC2 · S3</li><li>API Gateway</li><li>Cloud fundamentals</li></ul>
+    </div>
+    <div class="skill-card reveal" data-cursor="hover">
+      <div class="skill-icon">⚡</div>
+      <h3>Platforms</h3>
+      <ul><li>ServiceNow (CSA)</li><li>ServiceNow (CAD)</li><li>Workflow design</li></ul>
+    </div>
+    <div class="skill-card reveal" data-cursor="hover">
+      <div class="skill-icon">◈</div>
+      <h3>Databases</h3>
+      <ul><li>MySQL</li><li>SQL queries</li><li>Schema design</li></ul>
+    </div>
+    <div class="skill-card reveal" data-cursor="hover">
+      <div class="skill-icon">∑</div>
+      <h3>ML & AI</h3>
+      <ul><li>Deep Learning (CNN)</li><li>TensorFlow / Keras</li><li>Hugging Face</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects" id="projects">
+  <div class="section-header reveal">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Projects<em>.</em></h2>
+  </div>
+
+  <article class="project reveal" data-cursor="hover">
+    <div class="project-meta">
+      <span class="project-num">01</span>
+      <span class="project-tag">Deep Learning</span>
+    </div>
+    <div class="project-body">
+      <h3 class="project-title">Identification of Medical Plants using Deep Learning</h3>
+      <p class="project-desc">
+        An end-to-end deep learning solution that identifies medicinal plants from images and surfaces their traditional uses. Built with a CNN trained on a curated Hugging Face dataset and deployed through Streamlit for real-time inference.
+      </p>
+      <div class="project-stack">
+        <span>Python</span><span>TensorFlow</span><span>Keras</span><span>Streamlit</span><span>Hugging Face</span>
+      </div>
+      <a href="https://github.com/mallepallibharathi2021-cpu" class="project-link" data-cursor="hover" target="_blank" rel="noopener">
+        View on GitHub
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </article>
+
+  <article class="project reveal" data-cursor="hover">
+    <div class="project-meta">
+      <span class="project-num">02</span>
+      <span class="project-tag">Cloud · Internship</span>
+    </div>
+    <div class="project-body">
+      <h3 class="project-title">Cloud-Native Web Application on AWS</h3>
+      <p class="project-desc">
+        A production-style cloud application built during my internship at Brain o Vision. Configured EC2 instances for backend hosting, S3 for secure object storage, and API Gateway for RESTful endpoints connecting frontend and backend.
+      </p>
+      <div class="project-stack">
+        <span>AWS EC2</span><span>AWS S3</span><span>API Gateway</span><span>REST</span>
+      </div>
+      <a href="https://github.com/mallepallibharathi2021-cpu" class="project-link" data-cursor="hover" target="_blank" rel="noopener">
+        View on GitHub
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </article>
+
+  <article class="project reveal" data-cursor="hover">
+    <div class="project-meta">
+      <span class="project-num">03</span>
+      <span class="project-tag">Web · Personal</span>
+    </div>
+    <div class="project-body">
+      <h3 class="project-title">Personal Portfolio Website</h3>
+      <p class="project-desc">
+        This very site. A responsive, single-page portfolio with a custom interactive cursor, smooth scroll-based reveals, and zero JavaScript dependencies. Built to be fast on any device and deployable for free on GitHub Pages.
+      </p>
+      <div class="project-stack">
+        <span>HTML5</span><span>CSS3</span><span>Vanilla JS</span><span>GitHub Pages</span>
+      </div>
+      <a href="https://github.com/mallepallibharathi2021-cpu" class="project-link" data-cursor="hover" target="_blank" rel="noopener">
+        View on GitHub
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </article>
+</section>
+
+<!-- EXPERIENCE / TIMELINE -->
+<section class="section experience" id="experience">
+  <div class="section-header reveal">
+    <span class="section-num">04</span>
+    <h2 class="section-title">Journey<em>.</em></h2>
+  </div>
+  <div class="timeline">
+    <div class="tl-item reveal">
+      <div class="tl-marker"></div>
+      <div class="tl-content">
+        <span class="tl-date">Mar 2024 – May 2024</span>
+        <h3>Cloud Computing Intern</h3>
+        <p class="tl-org">Brain o Vision Solutions · Remote</p>
+        <p>Developed a cloud-native web application on AWS, configuring EC2 instances, S3 storage, and API Gateway endpoints. Participated in code reviews and weekly presentations.</p>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-marker"></div>
+      <div class="tl-content">
+        <span class="tl-date">2021 – 2025</span>
+        <h3>B.Tech, Computer Science Engineering</h3>
+        <p class="tl-org">K.S.R.M. College of Engineering, Kadapa · CGPA 9.4</p>
+        <p>Coursework in data structures, algorithms, databases, machine learning, and software engineering. Final-year project on deep learning for medicinal plant identification.</p>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-marker"></div>
+      <div class="tl-content">
+        <span class="tl-date">2024 · 2025</span>
+        <h3>ServiceNow Certifications</h3>
+        <p class="tl-org">Certified System Administrator (CSA) · Certified Application Developer (CAD)</p>
+        <p>Two professional certifications covering platform administration, scripting, application development, and workflow design on the ServiceNow platform.</p>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-marker"></div>
+      <div class="tl-content">
+        <span class="tl-date">2018 – 2020</span>
+        <h3>Intermediate (MPC) · 94%</h3>
+        <p class="tl-org">SPW Junior College, Tirupati</p>
+        <p>Mathematics, Physics, and Chemistry — foundation that sparked an interest in problem-solving and analytical thinking.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="contact-inner reveal">
+    <span class="section-num">05</span>
+    <h2 class="contact-title">Let's <em>build</em> something together.</h2>
+    <p class="contact-sub">
+      I'm actively looking for entry-level Software Engineer and ServiceNow Developer roles. If you have an opportunity — or just want to say hi — I'd love to hear from you.
+    </p>
+
+    <a href="mailto:mallepallibharathi2021@gmail.com" class="contact-email" data-cursor="hover">
+      mallepallibharathi2021@gmail.com
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H8M17 7v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+
+    <div class="contact-links">
+      <a href="https://www.linkedin.com/in/mallepalli-bharathi-7b97b427b" target="_blank" rel="noopener" data-cursor="hover">LinkedIn</a>
+      <a href="https://github.com/mallepallibharathi2021-cpu" target="_blank" rel="noopener" data-cursor="hover">GitHub</a>
+      <a href="tel:+917207094399" data-cursor="hover">+91 72070 94399</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Mallepalli Bharathi. Designed & built with care.</p>
+  <a href="#top" data-cursor="hover">Back to top ↑</a>
+</footer>
+
+<!-- RESUME MODAL -->
+<div class="resume-modal" id="resumeModal" aria-hidden="true" role="dialog" aria-labelledby="resumeName">
+  <div class="resume-backdrop" data-close></div>
+  <div class="resume-sheet" role="document">
+    <button class="resume-close" type="button" data-close aria-label="Close resume">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+
+    <div class="resume-paper">
+      <header class="resume-head">
+        <h1 id="resumeName">Mallepalli Bharathi</h1>
+        <p class="resume-tagline">Aspiring Software Engineer · Python Developer · ServiceNow Certified</p>
+        <p class="resume-contact">
+          Pulivendula, Andhra Pradesh, India &nbsp;·&nbsp; +91 72070 94399 &nbsp;·&nbsp;
+          <a href="mailto:mallepallibharathi2021@gmail.com">mallepallibharathi2021@gmail.com</a>
+        </p>
+        <p class="resume-contact">
+          <a href="https://www.linkedin.com/in/mallepalli-bharathi-7b97b427b" target="_blank" rel="noopener">LinkedIn</a> ·
+          <a href="https://github.com/mallepallibharathi2021-cpu" target="_blank" rel="noopener">GitHub</a> ·
+          <a href="#top">Portfolio</a>
+        </p>
+      </header>
+
+      <section class="resume-section">
+        <h2>Professional Summary</h2>
+        <p>Computer Science Engineering graduate (CGPA 9.4) with hands-on experience in Python, SQL, and cloud-native application development on AWS. ServiceNow Certified System Administrator and Application Developer with a strong foundation in data structures, web technologies, and machine learning. Quick learner with a proven academic record (94% in Intermediate, 9.8 CGPA in 10th) and a passion for solving real-world problems through code. Seeking an entry-level Software Engineer or ServiceNow Developer role to contribute fresh ideas and grow within a fast-paced engineering team.</p>
+      </section>
+
+      <section class="resume-section">
+        <h2>Education</h2>
+        <div class="resume-row">
+          <div>
+            <strong>B.Tech, Computer Science Engineering</strong><br>
+            <span class="resume-muted">K.S.R.M. College of Engineering, Kadapa</span>
+          </div>
+          <div class="resume-meta">2021 – 2025<br><span class="resume-muted">CGPA 9.4 / 10</span></div>
+        </div>
+        <div class="resume-row">
+          <div>
+            <strong>Intermediate (MPC)</strong><br>
+            <span class="resume-muted">SPW Junior College, Tirupati</span>
+          </div>
+          <div class="resume-meta">2018 – 2020<br><span class="resume-muted">94%</span></div>
+        </div>
+        <div class="resume-row">
+          <div>
+            <strong>Secondary School (Class X)</strong><br>
+            <span class="resume-muted">Sri Venkatappa Memorial English Medium School</span>
+          </div>
+          <div class="resume-meta">2018<br><span class="resume-muted">CGPA 9.8 / 10</span></div>
+        </div>
+      </section>
+
+      <section class="resume-section">
+        <h2>Technical Skills</h2>
+        <ul class="resume-skills">
+          <li><strong>Programming:</strong> Python, C, SQL</li>
+          <li><strong>Web:</strong> HTML, CSS, Streamlit</li>
+          <li><strong>Cloud & DevOps:</strong> AWS (EC2, S3, API Gateway), Cloud Computing fundamentals</li>
+          <li><strong>Platforms:</strong> ServiceNow (System Administration, Application Development)</li>
+          <li><strong>Databases:</strong> MySQL, SQL queries, basic database design</li>
+          <li><strong>Concepts:</strong> Object-Oriented Programming, Machine Learning</li>
+          <li><strong>Tools:</strong> VS Code, GitHub, MS Word, MS Excel</li>
+          <li><strong>Soft Skills:</strong> Problem solving, teamwork, fast learning, communication</li>
+          <li><strong>Languages:</strong> English (Professional), Telugu (Native)</li>
+        </ul>
+      </section>
+
+      <section class="resume-section">
+        <h2>Certifications</h2>
+        <ul class="resume-bullets">
+          <li>Certified System Administrator (CSA) — ServiceNow</li>
+          <li>Certified Application Developer (CAD) — ServiceNow</li>
+          <li>AWS Cloud Computing — hands-on training through industry internship</li>
+        </ul>
+      </section>
+
+      <section class="resume-section">
+        <h2>Internship Experience</h2>
+        <div class="resume-row">
+          <div>
+            <strong>Cloud Computing Intern</strong><br>
+            <span class="resume-muted">Brain o Vision Solutions · Remote</span>
+          </div>
+          <div class="resume-meta">Mar 2024 – May 2024</div>
+        </div>
+        <ul class="resume-bullets">
+          <li>Developed a cloud-native web application on AWS, gaining hands-on exposure to deploying and managing services in a production-like environment.</li>
+          <li>Configured and deployed Amazon EC2 instances to host the application backend, managing security groups and instance lifecycle.</li>
+          <li>Implemented secure object storage and static file hosting using Amazon S3, including bucket policies and access control.</li>
+          <li>Built and integrated RESTful endpoints using Amazon API Gateway to connect frontend clients with backend services.</li>
+          <li>Collaborated with peers and mentors in an agile workflow, participating in code reviews and presenting weekly progress.</li>
+        </ul>
+      </section>
+
+      <section class="resume-section">
+        <h2>Projects</h2>
+
+        <div class="resume-row">
+          <div><strong>Identification of Medical Plants using Deep Learning</strong></div>
+          <div class="resume-meta">Academic Project</div>
+        </div>
+        <p class="resume-stack">Python · Streamlit · TensorFlow / Keras · Hugging Face Datasets</p>
+        <ul class="resume-bullets">
+          <li>Built an end-to-end deep learning solution to identify medicinal plants from images and display their traditional and medical uses.</li>
+          <li>Trained a Convolutional Neural Network (CNN) on a curated Hugging Face dataset, achieving reliable classification accuracy across multiple plant species.</li>
+          <li>Designed an interactive web interface using Streamlit, chosen for real-time data fetching and rapid prototyping.</li>
+          <li>Handled the complete ML pipeline: dataset preprocessing, model training, evaluation, and deployment-ready inference.</li>
+        </ul>
+
+        <div class="resume-row">
+          <div><strong>Personal Portfolio Website</strong></div>
+          <div class="resume-meta">Self-Initiated</div>
+        </div>
+        <p class="resume-stack">HTML · CSS · JavaScript</p>
+        <ul class="resume-bullets">
+          <li>Designed and developed a responsive personal portfolio website showcasing projects, certifications, and technical skills.</li>
+          <li>Implemented clean, mobile-friendly layouts using semantic HTML and modern CSS techniques.</li>
+          <li>Deployed the site using GitHub Pages for free hosting and continuous deployment.</li>
+        </ul>
+
+        <div class="resume-row">
+          <div><strong>Student Database Management System</strong></div>
+          <div class="resume-meta">Mini Project</div>
+        </div>
+        <p class="resume-stack">Python · SQL</p>
+        <ul class="resume-bullets">
+          <li>Created a CRUD-based application to manage student records, marks, and attendance using Python and SQL.</li>
+          <li>Designed a normalized database schema and wrote optimized SQL queries for fast retrieval and reporting.</li>
+          <li>Implemented input validation and basic error handling for a smoother user experience.</li>
+        </ul>
+      </section>
+
+      <section class="resume-section">
+        <h2>Declaration</h2>
+        <p>I hereby declare that the information furnished above is true to the best of my knowledge and belief.</p>
+        <p class="resume-sign">Place: Pulivendula &nbsp;·&nbsp; <em>Mallepalli Bharathi</em></p>
+      </section>
+    </div>
+
+    <div class="resume-footer">
+      <a href="Mallepalli_Bharathi_Resume.docx" class="btn btn-primary" data-cursor="hover" download>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Download Resume</span>
+      </a>
+      <button type="button" class="btn btn-ghost" data-cursor="hover" data-close>Close</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
